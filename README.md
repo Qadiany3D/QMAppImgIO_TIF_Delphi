@@ -263,7 +263,7 @@ Add these units to your project:
 | File | |
 |---|---|
 | `QMAppImgIO_TIF.pas` | this library |
-| `QM_BaseType.pas` | Base types and pixel format definitions from [QM3D_Delphi](https://github.com/Qadiany3D/QM3D_Delphi). |
+| [QM_BaseType](https://github.com/Qadiany3D/QM3D_Delphi) | Base types and pixel format definitions. |
 
 The units use unit scope names (`System.SysUtils`, `System.Classes`), so Delphi XE2 or newer is required.
 Nothing else is needed. The largest accepted image is `QMAPPIMGIO_TIF_MAX_PIXELS` pixels
